@@ -4771,3 +4771,78 @@ Alternately, you can install this by running `pip install pycaret[models]`
 2026-06-09 02:07:56,049:WARNING:D:\Anurag\My Projects\Spine-Disease-Prediction-MLOps\venv\Lib\site-packages\_distutils_hack\__init__.py:33: UserWarning: Setuptools is replacing distutils.
   warnings.warn("Setuptools is replacing distutils.")
 
+2026-06-09 02:10:36,911:WARNING:D:\Anurag\My Projects\Spine-Disease-Prediction-MLOps\venv\Lib\site-packages\_distutils_hack\__init__.py:33: UserWarning: Setuptools is replacing distutils.
+  warnings.warn("Setuptools is replacing distutils.")
+
+2026-06-09 02:10:37,526:WARNING:D:\Anurag\My Projects\Spine-Disease-Prediction-MLOps\bentoml_service\service.py:18: BentoMLDeprecationWarning: `bentoml.Service` is deprecated since BentoML v1.4 and will be removed in a future version. Please upgrade to @bentoml.service().
+  svc = bentoml.Service(
+
+2026-06-09 02:10:48,218:WARNING:D:\Anurag\My Projects\Spine-Disease-Prediction-MLOps\venv\Lib\site-packages\_distutils_hack\__init__.py:33: UserWarning: Setuptools is replacing distutils.
+  warnings.warn("Setuptools is replacing distutils.")
+
+2026-06-09 02:10:48,218:WARNING:D:\Anurag\My Projects\Spine-Disease-Prediction-MLOps\venv\Lib\site-packages\_distutils_hack\__init__.py:33: UserWarning: Setuptools is replacing distutils.
+  warnings.warn("Setuptools is replacing distutils.")
+
+2026-06-09 02:10:48,244:WARNING:D:\Anurag\My Projects\Spine-Disease-Prediction-MLOps\venv\Lib\site-packages\_distutils_hack\__init__.py:33: UserWarning: Setuptools is replacing distutils.
+  warnings.warn("Setuptools is replacing distutils.")
+
+2026-06-09 02:10:48,246:WARNING:D:\Anurag\My Projects\Spine-Disease-Prediction-MLOps\venv\Lib\site-packages\_distutils_hack\__init__.py:33: UserWarning: Setuptools is replacing distutils.
+  warnings.warn("Setuptools is replacing distutils.")
+
+2026-06-09 02:10:48,252:WARNING:D:\Anurag\My Projects\Spine-Disease-Prediction-MLOps\venv\Lib\site-packages\_distutils_hack\__init__.py:33: UserWarning: Setuptools is replacing distutils.
+  warnings.warn("Setuptools is replacing distutils.")
+
+2026-06-09 02:10:48,295:WARNING:D:\Anurag\My Projects\Spine-Disease-Prediction-MLOps\venv\Lib\site-packages\_distutils_hack\__init__.py:33: UserWarning: Setuptools is replacing distutils.
+  warnings.warn("Setuptools is replacing distutils.")
+
+2026-06-09 02:10:48,343:WARNING:D:\Anurag\My Projects\Spine-Disease-Prediction-MLOps\venv\Lib\site-packages\_distutils_hack\__init__.py:33: UserWarning: Setuptools is replacing distutils.
+  warnings.warn("Setuptools is replacing distutils.")
+
+2026-06-09 02:10:48,352:WARNING:D:\Anurag\My Projects\Spine-Disease-Prediction-MLOps\venv\Lib\site-packages\_distutils_hack\__init__.py:33: UserWarning: Setuptools is replacing distutils.
+  warnings.warn("Setuptools is replacing distutils.")
+
+2026-06-09 02:10:48,378:WARNING:D:\Anurag\My Projects\Spine-Disease-Prediction-MLOps\venv\Lib\site-packages\_distutils_hack\__init__.py:33: UserWarning: Setuptools is replacing distutils.
+  warnings.warn("Setuptools is replacing distutils.")
+
+2026-06-09 02:10:48,468:WARNING:D:\Anurag\My Projects\Spine-Disease-Prediction-MLOps\venv\Lib\site-packages\_distutils_hack\__init__.py:33: UserWarning: Setuptools is replacing distutils.
+  warnings.warn("Setuptools is replacing distutils.")
+
+2026-06-09 02:10:48,503:WARNING:D:\Anurag\My Projects\Spine-Disease-Prediction-MLOps\venv\Lib\site-packages\_distutils_hack\__init__.py:33: UserWarning: Setuptools is replacing distutils.
+  warnings.warn("Setuptools is replacing distutils.")
+
+2026-06-09 02:10:48,785:WARNING:D:\Anurag\My Projects\Spine-Disease-Prediction-MLOps\bentoml_service\service.py:18: BentoMLDeprecationWarning: `bentoml.Service` is deprecated since BentoML v1.4 and will be removed in a future version. Please upgrade to @bentoml.service().
+  svc = bentoml.Service(
+
+2026-06-09 02:10:48,788:WARNING:D:\Anurag\My Projects\Spine-Disease-Prediction-MLOps\bentoml_service\service.py:18: BentoMLDeprecationWarning: `bentoml.Service` is deprecated since BentoML v1.4 and will be removed in a future version. Please upgrade to @bentoml.service().
+  svc = bentoml.Service(
+
+2026-06-09 02:10:48,794:WARNING:D:\Anurag\My Projects\Spine-Disease-Prediction-MLOps\bentoml_service\service.py:18: BentoMLDeprecationWarning: `bentoml.Service` is deprecated since BentoML v1.4 and will be removed in a future version. Please upgrade to @bentoml.service().
+  svc = bentoml.Service(
+
+2026-06-09 02:10:48,822:WARNING:D:\Anurag\My Projects\Spine-Disease-Prediction-MLOps\bentoml_service\service.py:18: BentoMLDeprecationWarning: `bentoml.Service` is deprecated since BentoML v1.4 and will be removed in a future version. Please upgrade to @bentoml.service().
+  svc = bentoml.Service(
+
+2026-06-09 02:10:48,837:WARNING:D:\Anurag\My Projects\Spine-Disease-Prediction-MLOps\bentoml_service\service.py:18: BentoMLDeprecationWarning: `bentoml.Service` is deprecated since BentoML v1.4 and will be removed in a future version. Please upgrade to @bentoml.service().
+  svc = bentoml.Service(
+
+2026-06-09 02:10:48,842:WARNING:D:\Anurag\My Projects\Spine-Disease-Prediction-MLOps\bentoml_service\service.py:18: BentoMLDeprecationWarning: `bentoml.Service` is deprecated since BentoML v1.4 and will be removed in a future version. Please upgrade to @bentoml.service().
+  svc = bentoml.Service(
+
+2026-06-09 02:10:48,888:WARNING:D:\Anurag\My Projects\Spine-Disease-Prediction-MLOps\bentoml_service\service.py:18: BentoMLDeprecationWarning: `bentoml.Service` is deprecated since BentoML v1.4 and will be removed in a future version. Please upgrade to @bentoml.service().
+  svc = bentoml.Service(
+
+2026-06-09 02:10:48,914:WARNING:D:\Anurag\My Projects\Spine-Disease-Prediction-MLOps\bentoml_service\service.py:18: BentoMLDeprecationWarning: `bentoml.Service` is deprecated since BentoML v1.4 and will be removed in a future version. Please upgrade to @bentoml.service().
+  svc = bentoml.Service(
+
+2026-06-09 02:10:48,944:WARNING:D:\Anurag\My Projects\Spine-Disease-Prediction-MLOps\bentoml_service\service.py:18: BentoMLDeprecationWarning: `bentoml.Service` is deprecated since BentoML v1.4 and will be removed in a future version. Please upgrade to @bentoml.service().
+  svc = bentoml.Service(
+
+2026-06-09 02:10:48,956:WARNING:D:\Anurag\My Projects\Spine-Disease-Prediction-MLOps\bentoml_service\service.py:18: BentoMLDeprecationWarning: `bentoml.Service` is deprecated since BentoML v1.4 and will be removed in a future version. Please upgrade to @bentoml.service().
+  svc = bentoml.Service(
+
+2026-06-09 02:10:49,041:WARNING:D:\Anurag\My Projects\Spine-Disease-Prediction-MLOps\bentoml_service\service.py:18: BentoMLDeprecationWarning: `bentoml.Service` is deprecated since BentoML v1.4 and will be removed in a future version. Please upgrade to @bentoml.service().
+  svc = bentoml.Service(
+
+2026-06-09 02:10:49,066:WARNING:D:\Anurag\My Projects\Spine-Disease-Prediction-MLOps\bentoml_service\service.py:18: BentoMLDeprecationWarning: `bentoml.Service` is deprecated since BentoML v1.4 and will be removed in a future version. Please upgrade to @bentoml.service().
+  svc = bentoml.Service(
+
